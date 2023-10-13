@@ -1,4 +1,4 @@
-# **Gitflow Workflow**
+# Gitflow
 
 Gitflow 워크플로우는 Vincent Driessen이 제안한 것으로, 소프트웨어 개발 프로젝트의 전체 수명주기에 걸쳐 효과적인 버전 관리를 지원하도록 설계되었습니다.
 
